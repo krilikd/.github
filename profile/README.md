@@ -20,11 +20,10 @@ I build root tools for OnePlus phones that behave like one system instead of a p
 <table>
 <tr>
 <td width="33%" align="center" valign="top">
-<a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_asb.png" alt="AutoSystemBoost" width="88"></a>
-<br><b><a href="https://github.com/krilikd-factory/AutoSystemBoost">AutoSystemBoost</a></b><br>
-<sub>🛸 Smart mode · native governor · DSP · thermal · honest diagnostics</sub><br><br>
-<img src="https://img.shields.io/github/stars/krilikd-factory/AutoSystemBoost?style=flat-square&color=16a34a&label=%E2%98%85" alt="stars">
-<img src="https://img.shields.io/github/downloads/krilikd-factory/AutoSystemBoost/total?style=flat-square&color=0f766e&label=%E2%AC%87" alt="downloads">
+<a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="88"></a>
+<br><b><a href="https://github.com/krilikd-factory/KRILIKD-kernel">KRILIKD Kernel</a></b><br>
+<sub>⚡ GKI · KernelSU-Next · SUSFS · BORE + ADIOS · exec gate</sub><br><br>
+<img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-kernel?style=flat-square&color=16a34a&label=release" alt="release">
 </td>
 <td width="33%" align="center" valign="top">
 <a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krizygisk.png" alt="KriZygisk" width="88"></a>
@@ -33,10 +32,11 @@ I build root tools for OnePlus phones that behave like one system instead of a p
 <img src="https://img.shields.io/github/v/release/krilikd-factory/KriZygisk?style=flat-square&color=16a34a&label=release" alt="release">
 </td>
 <td width="33%" align="center" valign="top">
-<a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="88"></a>
-<br><b><a href="https://github.com/krilikd-factory/KRILIKD-kernel">KRILIKD Kernel</a></b><br>
-<sub>⚡ GKI · KernelSU-Next · SUSFS · BORE + ADIOS · exec gate</sub><br><br>
-<img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-kernel?style=flat-square&color=16a34a&label=release" alt="release">
+<a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_asb.png" alt="AutoSystemBoost" width="88"></a>
+<br><b><a href="https://github.com/krilikd-factory/AutoSystemBoost">AutoSystemBoost</a></b><br>
+<sub>🛸 Smart mode · native governor · DSP · thermal · honest diagnostics</sub><br><br>
+<img src="https://img.shields.io/github/stars/krilikd-factory/AutoSystemBoost?style=flat-square&color=16a34a&label=%E2%98%85" alt="stars">
+<img src="https://img.shields.io/github/downloads/krilikd-factory/AutoSystemBoost/total?style=flat-square&color=0f766e&label=%E2%AC%87" alt="downloads">
 </td>
 </tr>
 </table>
