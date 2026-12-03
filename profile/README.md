@@ -9,24 +9,6 @@
   <a href="https://github.com/krilikd?tab=followers"><img src="https://img.shields.io/github/followers/krilikd?style=for-the-badge&logo=github&label=followers&color=065f46" alt="followers"></a>
 </p>
 
-### 👁 About
-
-<p align="center"><i>Ordo ab chao.</i></p>
-
-I work in the inner chamber of software: kernels, runtimes, low-level services and the architecture that holds them together. Where others see a finished façade, I read the foundation, measure every stone and leave the structure stronger than I found it.
-
-Every work follows the same rite: understand the whole design before laying a single brick, test every joint, and record what was built and why. No guesswork and no hollow promises, only work that stands up to inspection.
-
-I am ready to be entrusted with the inner workings of larger houses: complex codebases, critical infrastructure and long-lived products that need a steady hand, discretion and full ownership from the foundation up.
-
-<p align="center"><sub>The compass for precision · the square for honesty · the level for fairness.</sub></p>
-
-### 🏅 Honours
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/medals.svg" alt="Honours: Grand Architect, All-Seeing Kernel, Keeper of the Pillars, Master of Light, OnePlus Lodge" width="100%">
-</p>
-
 ### 🏭 KRILIKD Factory
 
 <table>
@@ -71,4 +53,22 @@ I am ready to be entrusted with the inner workings of larger houses: complex cod
   <img src="https://img.shields.io/badge/Kotlin-0b1f17?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin">
   <img src="https://img.shields.io/badge/GitHub%20Actions-0b1f17?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/KernelSU-0b1f17?style=for-the-badge&logo=android&logoColor=34d399" alt="KernelSU">
+</p>
+
+### 👁 About
+
+<p align="center"><i>Ordo ab chao.</i></p>
+
+I work in the inner chamber of software: kernels, runtimes, low-level services and the architecture that holds them together. Where others see a finished façade, I read the foundation, measure every stone and leave the structure stronger than I found it.
+
+Every work follows the same rite: understand the whole design before laying a single brick, test every joint, and record what was built and why. No guesswork and no hollow promises, only work that stands up to inspection.
+
+I am ready to be entrusted with the inner workings of larger houses: complex codebases, critical infrastructure and long-lived products that need a steady hand, discretion and full ownership from the foundation up.
+
+<p align="center"><sub>The compass for precision · the square for honesty · the level for fairness.</sub></p>
+
+### 🏅 Honours
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/medals.svg" alt="Honours: Grand Architect, All-Seeing Kernel, Keeper of the Pillars, Master of Light, OnePlus Lodge" width="100%">
 </p>
