@@ -9,13 +9,19 @@
   <a href="https://github.com/krilikd?tab=followers"><img src="https://img.shields.io/github/followers/krilikd?style=for-the-badge&logo=github&label=followers&color=065f46" alt="followers"></a>
 </p>
 
-### 👋 About · Обо мне
+### 👁 About
 
-I build root tools for OnePlus phones that behave like one system instead of a pile of tweaks: a tuning module that learns how *you* use the phone, a Zygisk that works on every root manager, and a kernel that ties them together. Everything is measured on real devices, tested in CI and explained in plain words — no placebo, no made-up percentages.
+<p align="center"><i>Ordo ab chao.</i></p>
 
-<sub>Делаю root-инструменты для OnePlus, которые работают как одна система, а не набор твиков: модуль, который учится тому, как <i>вы</i> пользуетесь телефоном, Zygisk для любого root-менеджера и ядро, которое их связывает. Всё проверяется на реальных устройствах и в CI и объясняется простыми словами — без плацебо и выдуманных процентов.</sub>
+I work in the inner chamber of software: kernels, runtimes, low-level services and the architecture that holds them together. Where others see a finished façade, I read the foundation, measure every stone and leave the structure stronger than I found it.
 
-### 🏅 Honours · Награды
+Every work follows the same rite: understand the whole design before laying a single brick, test every joint, and record what was built and why. No guesswork and no hollow promises, only work that stands up to inspection.
+
+I am ready to be entrusted with the inner workings of larger houses: complex codebases, critical infrastructure and long-lived products that need a steady hand, discretion and full ownership from the foundation up.
+
+<p align="center"><sub>The compass for precision · the square for honesty · the level for fairness.</sub></p>
+
+### 🏅 Honours
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/medals.svg" alt="Honours: Grand Architect, All-Seeing Kernel, Keeper of the Pillars, Master of Light, OnePlus Lodge" width="100%">
@@ -58,10 +64,11 @@ I build root tools for OnePlus phones that behave like one system instead of a p
   <img src="https://img.shields.io/badge/Linux%20kernel-0b1f17?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux kernel">
   <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-0b1f17?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C/C++">
   <img src="https://img.shields.io/badge/Shell-0b1f17?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Shell">
+  <img src="https://img.shields.io/badge/HTML-0b1f17?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-0b1f17?style=for-the-badge&logo=css&logoColor=663399" alt="CSS">
+  <img src="https://img.shields.io/badge/SQL-0b1f17?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL">
   <img src="https://img.shields.io/badge/Python-0b1f17?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
   <img src="https://img.shields.io/badge/Kotlin-0b1f17?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin">
   <img src="https://img.shields.io/badge/GitHub%20Actions-0b1f17?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/KernelSU-0b1f17?style=for-the-badge&logo=android&logoColor=34d399" alt="KernelSU">
 </p>
-
-<p align="center"><sub>📍 Tunisia · Italy &nbsp;·&nbsp; Political strategist · IT specialist &nbsp;·&nbsp; KRILIKD Factory</sub></p>
