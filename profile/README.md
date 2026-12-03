@@ -15,6 +15,12 @@ I build root tools for OnePlus phones that behave like one system instead of a p
 
 <sub>Делаю root-инструменты для OnePlus, которые работают как одна система, а не набор твиков: модуль, который учится тому, как <i>вы</i> пользуетесь телефоном, Zygisk для любого root-менеджера и ядро, которое их связывает. Всё проверяется на реальных устройствах и в CI и объясняется простыми словами — без плацебо и выдуманных процентов.</sub>
 
+### 🏅 Honours · Награды
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/medals.svg" alt="Honours: Grand Architect, All-Seeing Kernel, Keeper of the Pillars, Master of Light, OnePlus Lodge" width="100%">
+</p>
+
 ### 🏭 KRILIKD Factory
 
 <table>
