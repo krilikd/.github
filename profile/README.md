@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/profile_hero.svg" alt="Dima Krylov — founder of KRILIKD Factory" width="100%">
+<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_a1.svg" alt="Dima Krylov, founder of KRILIKD Factory" width="65%" align="top"></a><a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_a2.svg" alt="AutoSystemBoost" width="22.5%" align="top"></a><a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_a3.svg" alt="KRILIKD Factory" width="12.5%" align="top"></a>
+<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_b1.svg" alt="KRILIKD Factory" width="55%" align="top"></a><a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_b2.svg" alt="KRILIKD Kernel" width="15%" align="top"></a><a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_b3.svg" alt="KRILIKD Factory" width="12.5%" align="top"></a><a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_b4.svg" alt="KriZygisk" width="17.5%" align="top"></a>
 </p>
 
 <p align="center">
@@ -36,7 +37,10 @@
 </table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/stack.svg" alt="How the three projects fit together" width="100%">
+<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_top.svg" alt="One system: the full stack" width="100%" align="top"></a>
+<a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_asb.svg" alt="AutoSystemBoost" width="100%" align="top"></a>
+<a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_kz.svg" alt="KriZygisk" width="100%" align="top"></a>
+<a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_kernel.svg" alt="KRILIKD Kernel" width="100%" align="top"></a>
 </p>
 
 ### 🧰 Toolbox
