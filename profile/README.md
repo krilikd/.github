@@ -50,6 +50,7 @@
   <img src="https://img.shields.io/badge/CSS-0b1f17?style=for-the-badge&logo=css&logoColor=663399" alt="CSS">
   <img src="https://img.shields.io/badge/SQL-0b1f17?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL">
   <img src="https://img.shields.io/badge/Python-0b1f17?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
+  <img src="https://img.shields.io/badge/Java-0b1f17?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java">
   <img src="https://img.shields.io/badge/Kotlin-0b1f17?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin">
   <img src="https://img.shields.io/badge/GitHub%20Actions-0b1f17?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/KernelSU-0b1f17?style=for-the-badge&logo=android&logoColor=34d399" alt="KernelSU">
