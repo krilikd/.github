@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://t.me/DKomsomol"><img src="https://img.shields.io/badge/Telegram-DKomsomol-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://t.me/AutoSystemBoost"><img src="https://img.shields.io/badge/Group-AutoSystemBoost-0f766e?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram group"></a>
+  <a href="https://t.me/KRILIKD"><img src="https://img.shields.io/badge/Group-KRILIKD%20FACTORY-0f766e?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram group"></a>
   <a href="https://github.com/krilikd-factory"><img src="https://img.shields.io/badge/Org-KRILIKD%20Factory-16a34a?style=for-the-badge&logo=github&logoColor=white" alt="KRILIKD Factory"></a>
   <a href="https://github.com/krilikd?tab=followers"><img src="https://img.shields.io/github/followers/krilikd?style=for-the-badge&logo=github&label=followers&color=065f46" alt="followers"></a>
 </p>
