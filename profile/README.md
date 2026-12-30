@@ -17,7 +17,7 @@
 <td width="33%" align="center" valign="top">
 <a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="88"></a>
 <br><b><a href="https://github.com/krilikd-factory/KRILIKD-kernel">KRILIKD Kernel</a></b><br>
-<sub>⚡ GKI · SukiSU Nova / KernelSU-Next · SUSFS · NoMount · BORE + ADIOS · calmer sleep · exec gate</sub><br><br>
+<sub>⚡ Android GKI · built-in root · SUSFS · NoMount · BORE + ADIOS · calmer sleep · exec gate</sub><br><br>
 <img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-kernel?style=flat-square&color=16a34a&label=release" alt="release">
 </td>
 <td width="33%" align="center" valign="top">
@@ -57,7 +57,7 @@
   <img src="https://img.shields.io/badge/Java-0b1f17?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java">
   <img src="https://img.shields.io/badge/Kotlin-0b1f17?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin">
   <img src="https://img.shields.io/badge/GitHub%20Actions-0b1f17?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/KernelSU-0b1f17?style=for-the-badge&logo=android&logoColor=34d399" alt="KernelSU">
+  <img src="https://img.shields.io/badge/Android%20root-0b1f17?style=for-the-badge&logo=android&logoColor=34d399" alt="Android root">
 </p>
 
 ### 👁 About
@@ -75,7 +75,7 @@ I am ready to be entrusted with the inner workings of larger houses: complex cod
 ### 🏅 Honours
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/medals.svg" alt="Honours: Grand Architect, All-Seeing Kernel, Keeper of the Pillars, Master of Light, OnePlus Lodge" width="100%">
+  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/medals.svg" alt="Honours: Grand Architect, All-Seeing Kernel, Keeper of the Pillars, Master of Light, Android Lodge" width="100%">
 </p>
 
 ### 💚 Support my work
